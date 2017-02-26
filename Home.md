@@ -41,3 +41,5 @@
 | First layer height | 1.7      |
 | Fill Density       | 70 %     |
 | Speed(all)         | 8        |
+2. В пункте Fillament Setting измените значение Diametr на 3.9
+3. В пункте Printer Setting измените значиние Nozzle diameter на диаметр вашего экструдура(либо 2 мм либо 0.8 мм)
