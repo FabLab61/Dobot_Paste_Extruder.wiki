@@ -7,7 +7,7 @@
 | Применение                 | Кафе, рестораны,  частным предприниматели |
 | Точность позиционирования  | 0.6-1.5 mm                                 |             | 
 # Необходимое ПО для работы 
-[Repetier Host][]
+[Repetier Host][] - слайсер для работы с 3д моделями
 [Repetier Host]: https://www.repetier.com/
-[DobotStudio][]
+[DobotStudio][] софт по управления роборукой
 [DobotStudio]: http://dobot.cc/download-center/
