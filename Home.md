@@ -1,4 +1,4 @@
-![](C:\Users\groma\Desktop)# Dobot Paste Extruder Russian Wiki
+# Dobot Paste Extruder Russian Wiki
 | Характеристика             | Значение                                   |
 |----------------------------|--------------------------------------------|
 | Размер поля                | Circular 80*150 mm                         |
