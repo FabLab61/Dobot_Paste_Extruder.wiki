@@ -32,3 +32,11 @@
 
 * При первом включении запустите [DobotStudio](http://dobot.cc/download-center/) выберите из используемый устройств 3д принтер и перепрошейте роборуку после этого у вас запустится [Repetier Host](https://www.repetier.com/download-software/) 
 * Выберите Конфигуриции -> Настройки принтера и настройте Dobot согласно [мануалу](http://dobot.cc/upload/ue_upload/files/2016-10-09/Dobot%20Magician%20User%20Manual-Tutorial.pdf) стр. 67-79
+* Выберите пункт Слайсер -> Конфигурации. Здесь вам необходимо настроить роборуку для печати шоколадом.
+1. В пункте Print Setting измените следущие параметры
+| Наименование       | Значение |
+|--------------------|----------|
+| Layer height       | 1.7      |
+| First layer height | 1.7      |
+| Fill Density       | 70 %     |
+| Speed(all)         | 8        |
