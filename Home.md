@@ -7,4 +7,6 @@
 | Применение                 | Кафе, рестораны,  частным предпринимателям |
 | Точность позиционирования  | 0.6-1.5 mm                                 |             | 
 # Необходимое ПО для работы 
-[Repetier Host]: [https://www.repetier.com/]
+[Google][]
+[Google]: http://google.com/
+[RepetierHost]: [https://www.repetier.com/]
