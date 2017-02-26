@@ -9,5 +9,5 @@
 # Необходимое ПО для работы 
 [Repetier Host][] - слайсер для работы с 3д моделями
 [Repetier Host]: https://www.repetier.com/
-[DobotStudio][] софт по управления роборукой
+[DobotStudio][] - софт по управления роборукой
 [DobotStudio]: http://dobot.cc/download-center/
