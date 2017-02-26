@@ -30,4 +30,5 @@
 ## !!!ВАЖНО!!!
 > ПЕРЕД НАЧАЛОМ РАБОТЫ СНАЧАЛО ПОДСОЕДИНИТЕ ВСЕ ПРОВОДА(ШАГОВЫЙ ДВИГАТЕЛЬ И ТЕРМИСТР). ВОЗМОЖНОЕ ПОДВИСАНИЕ ПРОГРАММЫ ПРИ ПЛОХОМ СОЕДИНЕНИИ ТЕРМИСТРА
 
-При первом включении запустите [DobotStudio](http://dobot.cc/download-center/) выберите из используемый устройств 3д принтер и перепрошейте роборуку после этого у вас запустится [Repetier Host](https://www.repetier.com/download-software/) 
+* При первом включении запустите [DobotStudio](http://dobot.cc/download-center/) выберите из используемый устройств 3д принтер и перепрошейте роборуку после этого у вас запустится [Repetier Host](https://www.repetier.com/download-software/) 
+* Выберите Конфигуриции -> Настройки принтера и настройте Dobot согласно [мануалу](http://dobot.cc/upload/ue_upload/files/2016-10-09/Dobot%20Magician%20User%20Manual-Tutorial.pdf) стр. 67-79
